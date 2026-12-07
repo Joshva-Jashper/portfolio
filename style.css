@@ -87,6 +87,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 .hero h1 em { color: var(--accent); font-style: normal; }
 .hero-description { margin-top: 25px; max-width: 430px; color: var(--muted); font-size: clamp(16px, 1.45vw, 20px); line-height: 1.55; }
+.hero-description p + p { margin-top: 10px; }
 .hero-actions, .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
 .button {
   display: inline-flex;
