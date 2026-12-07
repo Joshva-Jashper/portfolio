@@ -208,6 +208,8 @@ h2 > span { color: var(--accent); }
 .contact { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding-block: clamp(41px, 6vw, 89px); }
 .contact-actions { flex: 0 0 auto; padding-bottom: 3px; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: center; min-height: 60px; padding-block: 8px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
+.site-footer .button { gap: 10px; min-height: 36px; padding-inline: 10px; font-size: 12px; }
+.site-footer .button span { color: var(--accent); }
 .footer-divider { color: var(--accent); margin-inline: 3px; }
 
 @media (max-width: 1020px) {
