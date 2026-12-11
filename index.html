@@ -65,7 +65,11 @@
       </div>
     </section>
 
-    <section class="project-numbers shell" aria-label="Highlights from the payment and hybrid testing projects">
+    <section class="project-numbers shell" aria-label="Highlights from SWARM, payment, and hybrid testing projects">
+      <div data-reveal>
+        <strong><span data-count aria-hidden="true">764</span><span class="sr-only">764 </span></strong>
+        <p>SWARM UI + API checks completed</p>
+      </div>
       <div data-reveal>
         <strong><span data-count aria-hidden="true">68</span><span class="sr-only">68 </span></strong>
         <p>Automated payment tests</p>
@@ -88,24 +92,31 @@
       </div>
 
       <div class="project-grid">
-        <article class="project" data-reveal data-motion-zone>
-          <div class="project-visual banking" aria-hidden="true">
-            <div class="preview banking-preview">
-              <div class="preview-bar"><b>SWARM QA</b><span>UI + API</span></div>
-              <div class="bank-summary">
-                <div><strong>603</strong><span>UI RUNS</span></div>
-                <div><strong>168</strong><span>API CHECKS</span></div>
+        <article class="project swarm-project" data-reveal data-motion-zone>
+          <div class="project-visual swarm-visual" aria-hidden="true">
+            <div class="swarm-console">
+              <div class="swarm-console-header mono"><span><i></i> SWARM / AUTOMATION</span><span>01 — 06</span></div>
+              <div class="swarm-console-title"><span>One journey.</span><strong>Every layer.</strong></div>
+              <div class="swarm-flow mono">
+                <span><b>01</b>Register</span><i></i><span><b>02</b>Verify OTP</span><i></i><span><b>03</b>Payment</span>
               </div>
-              <div class="bank-row"><span>Registration + OTP</span><i></i><b>MOCKED UI</b></div>
-              <div class="bank-row"><span>Chromium / Firefox / WebKit</span><i></i><b>3 ENGINES</b></div>
-              <div class="bank-row"><span>Direct HTTP checks</span><i></i><b>API</b></div>
+              <div class="swarm-engines mono">
+                <div><span>Chromium</span><i></i><b>UI</b></div>
+                <div><span>Firefox</span><i></i><b>UI</b></div>
+                <div><span>WebKit</span><i></i><b>UI</b></div>
+              </div>
+              <div class="swarm-console-footer mono"><span>API MOCKING + DIRECT HTTP</span><span class="swarm-signal"><i></i><i></i><i></i><i></i><i></i></span></div>
             </div>
           </div>
           <div class="project-content">
             <div class="project-meta mono"><span>UI + API AUTOMATION</span><time datetime="2026-12">DEC 2026</time></div>
             <h3>SWARM Registration Test Automation</h3>
-            <p>Automated registration, OTP, team management, payment, status, and support workflows with Playwright and pytest. Used API mocking for browser scenarios and direct HTTP requests for backend checks.</p>
-            <p>Recorded 603 UI executions across Chromium, Firefox, and WebKit, plus 168 API checks evaluated: 764 completed checks and 7 blocked by prerequisites or transport. Counts exclude reruns; snapshot: 9 December 2026.</p>
+            <p>From registration and OTP to team management, payment, status, and support. Built browser scenarios with API mocking and verified backend contracts through direct HTTP requests.</p>
+            <dl class="swarm-results">
+              <div><dt>UI executions</dt><dd>603</dd></div>
+              <div><dt>Completed API checks</dt><dd>161</dd></div>
+            </dl>
+            <p class="swarm-result-note">764 completed checks across UI and API. 168 API checks evaluated in total. Recorded 9 December 2026; reruns excluded.</p>
             <ul class="tags mono" aria-label="Technologies"><li>Playwright</li><li>pytest</li><li>API Mocking</li><li>GitHub Actions</li></ul>
             <a class="project-link mono" href="https://github.com/Joshva-Jashper/SWARM-hackathon-Registratioin-QA-Testing" target="_blank" rel="noopener" aria-label="View SWARM Registration Test Automation on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
           </div>
